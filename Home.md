@@ -1,0 +1,1 @@
+The Armadillo Workspace project wants to bring outdoor offices to the world.
